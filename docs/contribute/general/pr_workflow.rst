@@ -111,11 +111,21 @@ Once all criteria are met, you can create the PR through the GitHub interface.
 When Creating the Pull Request
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Please make sure to consider the following points when creating the PR:
+Note that for all pyfar packages, the commit history of the branch will be squashed into a single commit.
+The commit message of the squased commit is composed of the PR title and description.
+
+Accordingly, please make sure to respect the following points when creating the PR:
 
 - Provide a clear and descriptive title for the PR.
 - Write a detailed description of the changes made in the PR, including the motivation behind them and any relevant context.
 - If the PR addresses any existing issues, link them using the ``closes #issue-number`` syntax. Note that an existing issue does not mean that you can simply skip the PR description.
+
+Note that if the scope of the PR is adapted during the review process, an update of the PR description should only happen once it is ready to be merged.
+For discussion on the content with reviewers and maintainers, please use the comment functionality only.
+If an update to the description is required, a maintainer will ask you for it or update it for you.
+
+For better organization, please also consider the following:
+
 - Browse the available labels and assign the most appropriate ones to your PR.
 - If possible, add the PR to the *Weekly meeting* project board. Workflow automation will then assign the status :backlog:`Backlog` which is automatically updated during the process.
 - If a milestone is already defined for the next release you can also assign it to the PR. Otherwise, maintainers will take care of this later. Please ignore the corresponding (failing) workflow check.
@@ -131,5 +141,4 @@ The Review Process
 - After revising the PR according to the reviewers' comments, please re-request a review so that reviewers get informed about the updates.
 - You can also refer to the `reviewer guidelines <reviewing.html>`_ for more information on the review process.
 - If recent changes made to the ``main`` or ``develop`` branch are required for your PR, use ``git rebase`` instead of ``git merge``. This helps maintainability of the project.
-- During the review process, please only update the PR description if necessary or a reviewer requests it. To reply to reviewer comments, please use the comment functionality of GitHub instead.
-- If you find that during the review process the commit history gets very long consider squashing it using an interactive rebase. If maintainers find the commit history insufficiently compact they will either ask you to condense the history or squash the entire PR into a single commit when merging.
+- During the review process, please do not update the PR description. To reply to reviewer comments, please use the comment functionality of GitHub instead.
