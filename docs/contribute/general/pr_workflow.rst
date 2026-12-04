@@ -104,7 +104,7 @@ Please make sure to meet the following criteria:
 - Keep contributions made in a PR as compact and module as possible. It is always beneficial to re-use existing functionality when suitable.
 - Please refrain from making changes on code sections that are not related to the PR. This is to ensure that the git history remains clear and improves maintainability and most importantly makes reviewing a PR easier.
 - Please avoid purely cosmetic formatting changes. Maintainers will usually ask you to revert unrelated or purely cosmetic changes for maintainability reasons.
-- Please keep the git history as clean as possible and write descriptive and meaningful commit messages. Commit messages such as `"add fix"` are not descriptive enough.
+- Please write descriptive and meaningful commit messages, as they help reviewers follow your changes. Commit messages such as `"add fix"` are not descriptive enough.
 
 Once all criteria are met, you can create the PR through the GitHub interface.
 
@@ -140,5 +140,5 @@ The Review Process
 - Wait for the reviewers feedback and address the requested changes if necessary. Pyfar requires at least two approving reviews before a PR can be merged. For small changes, such as fixing small issues or updating the documentation, one approving review is usually sufficient.
 - After revising the PR according to the reviewers' comments, please re-request a review so that reviewers get informed about the updates.
 - You can also refer to the `reviewer guidelines <reviewing.html>`_ for more information on the review process.
-- If recent changes made to the ``main`` or ``develop`` branch are required for your PR, use ``git rebase`` instead of ``git merge``. This helps maintainability of the project.
+- If recent changes made to the ``main`` or ``develop`` branch are required for your PR, use ``git rebase`` instead of ``git merge``. This keeps the diff readable for reviewers.
 - During the review process, please do not update the PR description. Update it only once no further changes are made and the PR is ready to be merged. To reply to reviewer comments, please use the comment functionality of GitHub instead.
