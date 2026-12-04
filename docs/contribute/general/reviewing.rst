@@ -81,14 +81,12 @@ Review Checklist
 Maintainer Checklist
 --------------------
 
-- Make sure that
+- Before merging, make sure that
 
-   - changelog entries are added,
-   - there are sufficient approving reviews,
-   - all requested changes have been addressed,
-   - all required checks pass
-
-before merging the PR.
+  - changelog entries are added,
+  - there are sufficient approving reviews,
+  - all requested changes have been addressed,
+  - all required checks pass.
 
 - In case of merge conflicts, ask the author to resolve them by rebasing the current branch onto the respective target branch.
 - Ensure that the PR is targeting the correct branch and that the milestone is set appropriately. If not, adjust accordingly.
