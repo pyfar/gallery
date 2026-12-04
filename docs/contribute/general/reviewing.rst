@@ -81,11 +81,16 @@ Review Checklist
 Maintainer Checklist
 --------------------
 
-- Make sure that there are sufficient approving reviews before merging the PR and that all requested changes have been addressed.
-- Make sure that all required checks pass before merging the PR.
+- Before merging, make sure that
+
+  - changelog entries are added,
+  - there are sufficient approving reviews,
+  - all requested changes have been addressed,
+  - all required checks pass.
+
 - In case of merge conflicts, ask the author to resolve them by rebasing the current branch onto the respective target branch.
 - Ensure that the PR is targeting the correct branch and that the milestone is set appropriately. If not, adjust accordingly.
-- Check if the history of the PR is sufficiently clean. If there are many small commits that do not add value to the history, ask the author to squash them into meaningful commits. If necessary, assist the author with the process. You may also choose to squash and merge the PR yourself if appropriate.
-- After merging ensure that related issues are closed and that any relevant changelog entries are added. Don't forget to remove the git branch. No worries, GitHub has a restore feature if it is required in the near future.
+- PRs should always be merged with a single squashed commit. The title and description will become the new commit message. Accordingly, make sure that the PR title and description are appropriate and descriptive enough. If the scope of the PR changed during the review process, ask the author to update title and description based on the discussion before merging.
+- After merging ensure that related issues are closed. Don't forget to remove the git branch. No worries, GitHub has a restore feature if it is required in the near future.
 - If you want to reject a PR, provide a clear explanation to the author why the PR is being rejected and if possible suggest alternative approaches or solutions.
 - If a PR has not seen any activity in a long time or requires changes from another PR that is taking a long time, please move the status of the PR to :on-hold:`On Hold`. This avoids unnecessary reviews or commits.

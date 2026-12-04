@@ -104,18 +104,28 @@ Please make sure to meet the following criteria:
 - Keep contributions made in a PR as compact and module as possible. It is always beneficial to re-use existing functionality when suitable.
 - Please refrain from making changes on code sections that are not related to the PR. This is to ensure that the git history remains clear and improves maintainability and most importantly makes reviewing a PR easier.
 - Please avoid purely cosmetic formatting changes. Maintainers will usually ask you to revert unrelated or purely cosmetic changes for maintainability reasons.
-- Please keep the git history as clean as possible and write descriptive and meaningful commit messages. Commit messages such as `"add fix"` are not descriptive enough.
+- Please write descriptive and meaningful commit messages, as they help reviewers follow your changes. Commit messages such as `"add fix"` are not descriptive enough.
 
 Once all criteria are met, you can create the PR through the GitHub interface.
 
 When Creating the Pull Request
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Please make sure to consider the following points when creating the PR:
+Note that for all pyfar packages, the commit history of the branch will be squashed into a single commit.
+The commit message of the squashed commit is composed of the PR title and description.
+
+Accordingly, please make sure to respect the following points when creating the PR:
 
 - Provide a clear and descriptive title for the PR.
 - Write a detailed description of the changes made in the PR, including the motivation behind them and any relevant context.
 - If the PR addresses any existing issues, link them using the ``closes #issue-number`` syntax. Note that an existing issue does not mean that you can simply skip the PR description.
+
+Note that if the scope of the PR is adapted during the review process, an update of the PR description should only happen once it is ready to be merged.
+For discussion on the content with reviewers and maintainers, please use the comment functionality only.
+If an update to the description is required, a maintainer will ask you for it or update it for you.
+
+For better organization, please also consider the following:
+
 - Browse the available labels and assign the most appropriate ones to your PR.
 - If possible, add the PR to the *Weekly meeting* project board. Workflow automation will then assign the status :backlog:`Backlog` which is automatically updated during the process.
 - If a milestone is already defined for the next release you can also assign it to the PR. Otherwise, maintainers will take care of this later. Please ignore the corresponding (failing) workflow check.
@@ -130,6 +140,5 @@ The Review Process
 - Wait for the reviewers feedback and address the requested changes if necessary. Pyfar requires at least two approving reviews before a PR can be merged. For small changes, such as fixing small issues or updating the documentation, one approving review is usually sufficient.
 - After revising the PR according to the reviewers' comments, please re-request a review so that reviewers get informed about the updates.
 - You can also refer to the `reviewer guidelines <reviewing.html>`_ for more information on the review process.
-- If recent changes made to the ``main`` or ``develop`` branch are required for your PR, use ``git rebase`` instead of ``git merge``. This helps maintainability of the project.
-- During the review process, please only update the PR description if necessary or a reviewer requests it. To reply to reviewer comments, please use the comment functionality of GitHub instead.
-- If you find that during the review process the commit history gets very long consider squashing it using an interactive rebase. If maintainers find the commit history insufficiently compact they will either ask you to condense the history or squash the entire PR into a single commit when merging.
+- If recent changes made to the ``main`` or ``develop`` branch are required for your PR, use ``git rebase`` instead of ``git merge``. This keeps the diff readable for reviewers.
+- During the review process, please do not update the PR description. Update it only once no further changes are made and the PR is ready to be merged. To reply to reviewer comments, please use the comment functionality of GitHub instead.
