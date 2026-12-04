@@ -112,7 +112,7 @@ When Creating the Pull Request
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Note that for all pyfar packages, the commit history of the branch will be squashed into a single commit.
-The commit message of the squased commit is composed of the PR title and description.
+The commit message of the squashed commit is composed of the PR title and description.
 
 Accordingly, please make sure to respect the following points when creating the PR:
 
@@ -141,4 +141,4 @@ The Review Process
 - After revising the PR according to the reviewers' comments, please re-request a review so that reviewers get informed about the updates.
 - You can also refer to the `reviewer guidelines <reviewing.html>`_ for more information on the review process.
 - If recent changes made to the ``main`` or ``develop`` branch are required for your PR, use ``git rebase`` instead of ``git merge``. This helps maintainability of the project.
-- During the review process, please do not update the PR description. To reply to reviewer comments, please use the comment functionality of GitHub instead.
+- During the review process, please do not update the PR description. Update it only once no further changes are made and the PR is ready to be merged. To reply to reviewer comments, please use the comment functionality of GitHub instead.
