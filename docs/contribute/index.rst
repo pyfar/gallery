@@ -96,6 +96,7 @@ community for the acoustics research community. We welcome any contributions
    Reporting Issues <general/reporting_issues>
    Development Guidelines <general/pr_workflow>
    Reviewer Guidelines <general/reviewing>
+   Triager Guidelines <general/triager_guidelines>
    Documented Enhancement Proposals <general/deps>
    Governance <general/governance>
 
