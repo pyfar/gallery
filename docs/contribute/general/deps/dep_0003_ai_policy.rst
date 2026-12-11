@@ -46,7 +46,7 @@ Code Quality
 
 Contributors are expected to submit code that meets pyfar's standards specified
 in the `contribution guidelines <https://pyfar-gallery.readthedocs.io/en/latest/contribute/index.html>`_.
-We will reject pull requests that we deem to be "AI slop". Also keep the
+We will reject pull requests that we deem to be "AI slop", do not follow the contribution guidelines or are not according to the quality standards maintainers and reviewers require. Also keep the
 pull requests' size manageable for the reviewers and maintainers.
 
 Copyright
