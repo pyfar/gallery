@@ -136,19 +136,9 @@ The responsibilities of a Maintainer include:
 
 **Required experience level:**
 
-At least 1-2 years of active experience in developing the respective package.
-Maintainers will be appointed by the steering council, but self-nominations are also possible. The final decision will be made by the steering council.
-
-.. note:: Marco
-
-   The review related part should be moved to the respective section in the contribution guidelines.
-
-Before merging a pull request, a Maintainer should check the following items:
-
-- Did all CircleCi tests pass?
-- Were all types of review provided? (See the section Review for more details.)
-- In which branch should this PR be merged? Is the correct one selected?
-- When is the right time to merge this PR? Is it connected to any releases?
+At least 1-2 years of active experience in developing the respective package to ensure continuity within a project.
+Maintainers will be appointed by the steering council, but self-nominations are also possible.
+The final decision will be made by the steering council which represents the interest of the entire pyfar ecosystem.
 
 
 Copyright
