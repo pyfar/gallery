@@ -47,7 +47,7 @@ For all roles, people who have been inactive for a certain period should be cont
 Steering Council
 ~~~~~~~~~~~~~~~~
 
-The responsibilities of the steering council are found in the governance section of the contribution guidelines.
+The section on the steering council is found in the :doc:`governance section </contribute/general/governance>`.
 
 
 Community Manager
