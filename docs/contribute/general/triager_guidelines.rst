@@ -4,8 +4,7 @@ Triager Guidelines
 A **Triager** (also called Issue Manager) is responsible for managing issues and
 pull requests in a specific package. The role does not require writing
 code. Its purpose is to keep the issue and the pull request sections organized
-so that Maintainers and Contributors can concentrate on development.
-
+so that Developers and Contributors can concentrate on development.
 
 Scope
 -----
@@ -14,7 +13,6 @@ Scope
   several packages if they prefer, but each of these is a separate role that
   is assigned separately.
 - A package can have **more than one** Triager.
-
 
 Responsibilities
 ----------------
@@ -67,13 +65,12 @@ Issues
 - **Check reproducibility:** a bug report should contain the package and
   Python version, the operating system, steps to reproduce, and expected vs.
   actual behavior. If information is missing, ask for it in a comment and add
-  the label ``[question]``.
+  the label ``question``.
 - **Link duplicates and related issues:** search for related issues; close duplicates,
   referencing the original issue in the comment section.
 - **Label good first issues:** add ``good first issue`` if the task is clearly
   described and does not require deep knowledge of the existing code. Ideally,
   add a short hint on where to start.
-
 
 Requirements
 ------------
@@ -84,7 +81,6 @@ Requirements
 - **Helpful, not required:** programming experience. It makes it easier to
   judge whether a bug report is reproducible and to estimate the size of a
   task. If you are unsure, ask a Maintainer or Developer for help.
-
 
 How to become a Triager
 -----------------------
