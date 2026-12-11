@@ -61,8 +61,8 @@ Package specific roles
 Contributor
 ^^^^^^^^^^^
 
-A Contributor is anyone who contributes to a package in any way. So, if someone has simply submitted reviews, added an issue or created a pull request, that person is considered a Contributor.
-This is not a category that needs to be assigned, every contributor can be listed.
+A Contributor is anyone who contributes to a package in the form of for example a reported issue or submitted pull request.
+This is not a category that is explicitly assigned and accordingly does not include formal responsibilities within the project.
 Contributors are not necessarily part of the pyfar organization.
 
 
