@@ -80,5 +80,5 @@ submit a pull request according to the ‘Responsibility’ section above.
 Acknowledgements
 ~~~~~~~~~~~~~~~~
 
-We thank the SciPy developers for their AI policy, upon which this document
+We thank the SciPy developers for their `AI policy <https://docs.scipy.org/doc/scipy-1.18.0/dev/conduct/ai_policy.html>`_, upon which this document
 is largely based.
