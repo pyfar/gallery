@@ -26,7 +26,7 @@ Each individual should have clear roles and responsibilities; the roles can be c
 - Developer,
 - Maintainer,
 - Reviewer,
-- Triage,
+- Triager,
 - Community Manager.
 
 With the exception of the Community Manager, each role is assigned to individuals within a single package.
@@ -92,10 +92,10 @@ A more detailed description of the review process will be developed and added to
 **Required experience level:**
 Reviewers can work on different experience levels. Basic experience suffices for basic review (encouraged for newcomers as well), for detailed technical reviews some experience is recommended.
 
-Triage
+Triager
 ^^^^^^
 
-A Triage (aka Issue Manager) should take care of managing issues and pull requests in the specific package. The concrete tasks of a Triager are:
+A Triager (aka Issue Manager) should take care of managing issues and pull requests in the specific package. The concrete tasks of a Triager are:
 
 - General:
 
