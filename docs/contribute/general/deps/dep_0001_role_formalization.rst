@@ -10,27 +10,20 @@ DEP-1: Formalization of Roles
 Roles and Responsibilities
 ---------------------------
 
-Structure description
-~~~~~~~~~~~~~~~~~~~~~~
-
-The current and future structure of the pyfar project was discussed at the retreat.
-The project should not have a BDFL (Benevolent Dictator for Life) who makes decisions alone or takes responsibility for the entire project.
-The opinions and suggestions of all project members should be respected and may form the basis for the final decision.
-
-The project organization should now include the Steering Council,
-i.e. a group of people who are required to be involved in important organizational, technical, and process/meta level decisions and who are responsible for the overall direction of the project.
-
-Each individual should have clear roles and responsibilities; the roles can be categorized as follows:
+The DEP formalizes roles of individuals and their responsibilities within the pyfar ecosystem and it's packages.
+The roles can be categorized as follows:
 
 - Contributor,
 - Developer,
 - Maintainer,
 - Reviewer,
 - Triager,
-- Community Manager.
+- Community Manager,
+- Steering Council.
 
-With the exception of the Community Manager, each role is assigned to individuals within a single package.
+With the exception of the Community Manager and Steering Council, each role is assigned to individuals within a single package.
 There should be only one Community Manager, who is in charge of the entire pyfar project.
+The responsibilities of the Steering Council are described in the :doc:`governance document </contribute/general/governance>`.
 
 The minimum number of people in each role depends on the size of the package and its workload.
 Package maintainers should ensure that there are enough people in each role. At least one person should be assigned to each role, but the total number of people in each role should be adapted based on actual need.
@@ -43,11 +36,6 @@ For all roles, people who have been inactive for a certain period should be cont
 
 .. image:: https://hackmd.io/_uploads/SknbiVt-fx.png
   :alt: Roles model of the pyfar project
-
-Steering Council
-~~~~~~~~~~~~~~~~
-
-The section on the steering council is found in the :doc:`governance section </contribute/general/governance>`.
 
 
 Community Manager
