@@ -31,7 +31,7 @@ community for the acoustics research community. We welcome any contributions
       If you want to add code or documentation, a good starting point for ideas
       are the issues on GitHub. The GitHub projects are linked through the
       `Code` buttons `pyfar.org <https://pyfar.org>`_. If you have own ideas for contributions, may it be
-      code, or other things, it would be best to get in touch through `Slack <https://join.slack.com/t/pyfar/shared_invite/zt-2eacdhww2-iUiPnh_wuqg2zD939wL4kw>`_
+      code, or other things, it would be best to get in touch through `Slack <https://docs.google.com/forms/d/e/1FAIpQLSe7m0mWl1zpW9PCVwseGFDlEB2jYjKRslTsFMyAeqe2Cn5oig/viewform?usp=publish-editor>`_
       or info@pyfar.org. Before starting, please have a look at the `contribution guidelines`_.
 
    .. grid-item-card::
@@ -51,7 +51,7 @@ community for the acoustics research community. We welcome any contributions
       **Contribute to the open educational resources**
       ^^^^
       If you want to contribute to the open educational resources, please first get in
-      touch with us through `Slack <https://join.slack.com/t/pyfar/shared_invite/zt-2eacdhww2-iUiPnh_wuqg2zD939wL4kw>`_
+      touch with us through `Slack <https://docs.google.com/forms/d/e/1FAIpQLSe7m0mWl1zpW9PCVwseGFDlEB2jYjKRslTsFMyAeqe2Cn5oig/viewform?usp=publish-editor>`_
       or info@pyfar.org.
       Guidelines on how to contribute assignments in the form of a Jupyter
       notebook can be found in the section on `contributing to the open educational resources`_.
@@ -62,7 +62,7 @@ community for the acoustics research community. We welcome any contributions
       **Develop a package from scratch**
       ^^^^
       If you want to develop a pyfar package from scratch, please first get in
-      touch with us through `Slack <https://join.slack.com/t/pyfar/shared_invite/zt-2eacdhww2-iUiPnh_wuqg2zD939wL4kw>`_
+      touch with us through `Slack <https://docs.google.com/forms/d/e/1FAIpQLSe7m0mWl1zpW9PCVwseGFDlEB2jYjKRslTsFMyAeqe2Cn5oig/viewform?usp=publish-editor>`_
       or info@pyfar.org.
       We have created a `package template`_ for this purpose.
 
