@@ -1,4 +1,6 @@
 env/
+venv/
+.venv/
 _build
 .DS_Store
 tests/__pycache__/*
